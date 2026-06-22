@@ -6,7 +6,7 @@ import requests
 
 # Токен бота и ID владельца
 BOT_TOKEN = "8828051974:AAElDq5OrPj2EenZWIj_Po9BETun9sd7QUs"
-OWNER_ID = 8438875346
+OWNER_ID = 
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
 
